@@ -1,0 +1,7 @@
+{
+  "name": "gedion-soil-intelligence-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Gedion Soil Intelligence AI – soil analysis, crop and fertilizer guidance (Afaan Oromoo, Amharic, English)",
+  "type": "module"
+}
